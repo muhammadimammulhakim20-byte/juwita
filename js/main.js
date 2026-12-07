@@ -19,7 +19,7 @@ const CONFIG = {
   // Playlist Spotify: tempel link Spotify apa pun (playlist / album / track) — player akan menyesuaikan.
   // Cara dapat link: Spotify → klik ••• pada playlist → Share → Copy link to playlist
   spotify: {
-    url: 'https://open.spotify.com/playlist/283KZyG7jACw7AVbmBXE3h?si=0853acb6e9b843cb',
+    url: 'https://open.spotify.com/playlist/283KZyG7jACw7AVbmBXE3h?si=b9bMeaU1TJqlfdVeNN0AlA',
     height: 352                        // tinggi player (px). 352 = lengkap, 152 = ringkas
   },
   contact: {
